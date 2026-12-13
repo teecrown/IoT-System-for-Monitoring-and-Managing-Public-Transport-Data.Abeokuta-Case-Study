@@ -32,7 +32,7 @@ st_autorefresh(
 # API CONFIGURATION
 # =====================================================
 
-API_URL = "https://iot-transport-system-1.onrender.com"
+API_URL = "https://iot-transport-monitoring-and-management.onrender.com"
 
 LATEST_ENDPOINT = f"{API_URL}/latest"
 TELEMETRY_ENDPOINT = f"{API_URL}/telemetry"
